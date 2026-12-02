@@ -1,11 +1,11 @@
 Summary:	Automated Password Generator (apg)
 Name:		apg
 Version:	2.3.0b
-Release:	1
+Release:	2
 License:	BSD
 Group:		System/Configuration/Other
 Source0:	%{name}-%{version}.tar.gz
-URL:		https://www.adel.nursat.kz/apg/
+URL:		https://github.com/jabenninghoff/apg
 BuildRoot:	%{_tmppath}/%{name}-%{version}-root
 
 %description
